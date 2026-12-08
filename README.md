@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0189-rotate-array) |
+| [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0231-power-of-two) |
 | [0258-add-digits](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0258-add-digits) |
 | [0263-ugly-number](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0263-ugly-number) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0050-powx-n) |
+| [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0231-power-of-two) |
 ## Linked List
 |  |
@@ -126,6 +128,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0014-longest-common-prefix) |
+| [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 ## Trie
 |  |
 | ------- |
@@ -160,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0094-binary-tree-inorder-traversal](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0094-binary-tree-inorder-traversal) |
 | [0144-binary-tree-preorder-traversal](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
+| [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 | [0496-next-greater-element-i](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0735-asteroid-collision) |
