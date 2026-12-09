@@ -24,11 +24,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0050-powx-n) |
 | [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0231-power-of-two) |
+| [0234-palindrome-linked-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0234-palindrome-linked-list) |
 ## Linked List
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0002-add-two-numbers) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0083-remove-duplicates-from-sorted-list) |
+| [0234-palindrome-linked-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0234-palindrome-linked-list) |
 | [0237-delete-node-in-a-linked-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0237-delete-node-in-a-linked-list) |
 ## Array
 |  |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0027-remove-element) |
 | [0088-merge-sorted-array](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [1089-duplicate-zeros](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1089-duplicate-zeros) |
@@ -164,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
+| [0234-palindrome-linked-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0735-asteroid-collision) |
