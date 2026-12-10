@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0496-next-greater-element-i](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0503-next-greater-element-ii) |
+| [0605-can-place-flowers](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0704-binary-search) |
 | [0735-asteroid-collision](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0735-asteroid-collision) |
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0011-container-with-most-water) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0605-can-place-flowers](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0605-can-place-flowers) |
 ## String
 |  |
 | ------- |
