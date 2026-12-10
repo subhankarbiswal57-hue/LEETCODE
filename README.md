@@ -82,6 +82,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [1089-duplicate-zeros](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1089-duplicate-zeros) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1346-check-if-n-and-its-double-exist) |
+| [1768-merge-strings-alternately](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1768-merge-strings-alternately) |
 ## Binary Search
 |  |
 | ------- |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
+| [1768-merge-strings-alternately](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1768-merge-strings-alternately) |
 ## Trie
 |  |
 | ------- |
