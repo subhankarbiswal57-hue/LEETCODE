@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 | [0231-power-of-two](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0231-power-of-two) |
 | [0234-palindrome-linked-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0394-decode-string) |
 ## Linked List
 |  |
 | ------- |
@@ -139,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
+| [0394-decode-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0394-decode-string) |
 | [1768-merge-strings-alternately](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1768-merge-strings-alternately) |
 | [2390-removing-stars-from-a-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Trie
@@ -178,6 +180,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0145-binary-tree-postorder-traversal](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0145-binary-tree-postorder-traversal) |
 | [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0735-asteroid-collision) |
