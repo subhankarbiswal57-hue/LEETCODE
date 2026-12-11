@@ -140,6 +140,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 | [1768-merge-strings-alternately](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1768-merge-strings-alternately) |
+| [2390-removing-stars-from-a-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Trie
 |  |
 | ------- |
@@ -167,6 +168,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0258-add-digits](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0258-add-digits) |
 | [0735-asteroid-collision](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0735-asteroid-collision) |
 | [0867-transpose-matrix](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0867-transpose-matrix) |
+| [2390-removing-stars-from-a-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 | [2739-total-distance-traveled](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2739-total-distance-traveled) |
 ## Stack
 |  |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2104-sum-of-subarray-ranges](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
+| [2390-removing-stars-from-a-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Monotonic Stack
 |  |
 | ------- |
