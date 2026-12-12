@@ -50,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0136-single-number](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0136-single-number) |
+| [0162-find-peak-element](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0162-find-peak-element) |
 | [0169-majority-element](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0217-contains-duplicate) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0035-search-insert-position) |
+| [0162-find-peak-element](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0349-intersection-of-two-arrays) |
 | [0374-guess-number-higher-or-lower](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0374-guess-number-higher-or-lower) |
