@@ -145,6 +145,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0022-generate-parentheses) |
 | [0224-basic-calculator](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0224-basic-calculator) |
 | [0394-decode-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0394-decode-string) |
+| [1021-remove-outermost-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1768-merge-strings-alternately) |
 | [2390-removing-stars-from-a-string](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2390-removing-stars-from-a-string) |
 ## Trie
@@ -189,6 +190,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0503-next-greater-element-ii](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0739-daily-temperatures) |
+| [1021-remove-outermost-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2104-sum-of-subarray-ranges](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2104-sum-of-subarray-ranges) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
@@ -272,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0022-generate-parentheses) |
+| [1021-remove-outermost-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/1021-remove-outermost-parentheses) |
 ## Interactive
 |  |
 | ------- |
