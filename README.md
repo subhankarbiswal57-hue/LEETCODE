@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0008-string-to-integer-atoi](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0008-string-to-integer-atoi) |
 | [0013-roman-to-integer](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0014-longest-common-prefix) |
 | [0022-generate-parentheses](https://github.com/subhankarbiswal57-hue/LEETCODE/tree/master/0022-generate-parentheses) |
